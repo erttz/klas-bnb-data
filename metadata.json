@@ -2,7 +2,7 @@
   "name": "KLAS",
   "symbol": "KLAS",
   "decimals": 9,
-  "description": "KLAS is a fixed-supply token (1,000,000) created as a simple, transparent and decentralized asset. No taxes, no minting, no burning, no hidden functions. Pure supply, clean purpose, fully controlled by the community holding it.",
+  "description": "KLAS is a fixed-supply token (1,000,000) created as a simple and transparent BEP-20 asset on the BNB Chain.",
   "image": "https://ipfs.io/ipfs/QmUatqvH6zUx8rH2y8CJdwq1Rmp6HayJBvP9evYy6eWDt2",
   "external_url": "https://t.me/NNetworkHQ",
   "properties": {
